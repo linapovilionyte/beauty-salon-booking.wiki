@@ -23,7 +23,7 @@
 
 ---
 
-## Įvadas
+## 1. Įvadas
 
 Šiuolaikinės grožio paslaugų įmonės susiduria su poreikiu patogiai valdyti teikiamas paslaugas, klientų rezervacijas ir su jomis susijusią informaciją. Tradicinis rezervacijų valdymas telefonu ar kitomis neautomatizuotomis priemonėmis gali apsunkinti tiek klientų aptarnavimą, tiek salonų darbuotojų darbą, todėl aktualu sukurti patogią saityno sistemą, leidžiančią klientams savarankiškai pasirinkti norimą paslaugą ir rezervuoti vizito laiką, o salonų darbuotojams – efektyviai administruoti paslaugas ir rezervacijas.
 
@@ -31,11 +31,11 @@
 
 ---
 
-## 1. Sprendžiamo uždavinio aprašymas
+## 2. Sprendžiamo uždavinio aprašymas
 
 Šiame skyriuje aprašoma kuriama sistema, jos paskirtis bei pagrindiniai funkciniai reikalavimai. Taip pat apibrėžiami pagrindiniai sistemos taikomosios srities objektai ir jų tarpusavio ryšiai.
 
-### 1.1. Sistemos paskirtis
+### 2.1. Sistemos paskirtis
 
 Projekto tikslas – sukurti saityno sistemą, skirtą grožio salonų paslaugų ir klientų rezervacijų valdymui.
 
@@ -57,7 +57,7 @@ _1 pav. Supaprastinta sistemos esybių ir jų ryšių diagrama._
 
 Vienas salonas turi daug paslaugų, viena paslauga – daug rezervacijų. Kiekviena rezervacija priklauso vienam klientui, o kiekvienas darbuotojas priskirtas vienam salonui. Rezervacija gali būti šių būsenų: laukiama, patvirtinta, atšaukta.
 
-### 1.2. Funkciniai reikalavimai
+### 2.2. Funkciniai reikalavimai
 
 **Neregistruotas naudotojas galės:**
 
@@ -111,7 +111,7 @@ Numatomos trys pagrindinės naudotojų rolės:
 
 ---
 
-## 2. Sistemos architektūra
+## 3. Sistemos architektūra
 
 Sistema bus realizuojama taikant kliento–serverio architektūrą.
 
@@ -130,7 +130,7 @@ _2 pav. Grožio salonų paslaugų ir rezervacijų valdymo sistemos diegimo diagr
 
 ---
 
-## 3. Pasirinktos technologijos
+## 4. Pasirinktos technologijos
 
 - **Kliento pusė – [React.js](https://react.dev/).** Grafinė naudotojo sąsaja bus kuriama naudojant JavaScript biblioteką React.
 - **Serverio pusė – [Laravel](https://laravel.com/docs) (PHP).** Serverio dalis bus realizuojama naudojant PHP karkasą Laravel.
@@ -142,7 +142,7 @@ _2 pav. Grožio salonų paslaugų ir rezervacijų valdymo sistemos diegimo diagr
 
 ---
 
-## Išvados ir rekomendacijos
+## 5. Išvados ir rekomendacijos
 
 1. Apibrėžta kuriamos grožio salonų paslaugų ir rezervacijų valdymo sistemos paskirtis bei pagrindinės funkcijos.
 2. Išskirti pagrindiniai taikomosios srities objektai: grožio salonas, paslauga ir rezervacija, tarp kurių nustatyti prasminiai ir hierarchiniai ryšiai.
@@ -153,6 +153,6 @@ _2 pav. Grožio salonų paslaugų ir rezervacijų valdymo sistemos diegimo diagr
 
 ---
 
-## Literatūros sąrašas
+## 6. Literatūros sąrašas
 
 1. KAUNO TECHNOLOGIJOS UNIVERSITETAS. T120B165 Saityno taikomųjų programų projektavimas Tomas Blažauskas. Moodle [interaktyvus]. Prieiga per internetą: https://moodle.ktu.edu/course/view.php?id=932. [Žiūrėta 2026-09-21].
