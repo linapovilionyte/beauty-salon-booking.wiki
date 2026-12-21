@@ -12,7 +12,7 @@
 
 ## Turinys
 
-1. [Įvadas](##Įvadas)
+1. [Įvadas](#Įvadas)
 2. [Sprendžiamo uždavinio aprašymas](#1-sprendžiamo-uždavinio-aprašymas)
    - [Sistemos paskirtis](#11-sistemos-paskirtis)
    - [Funkciniai reikalavimai](#12-funkciniai-reikalavimai)
